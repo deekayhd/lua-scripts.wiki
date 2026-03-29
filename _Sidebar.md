@@ -1,4 +1,4 @@
-[Tipa, Tricks and How-Tos](https://github.com/deekayhd/lua-scripts/wiki/Howtos.md)
+[Tipa, Tricks and How-Tos](https://github.com/deekayhd/lua-scripts/wiki/Howtos)
 
 [Libraries](https://github.com/darktable-org/lua-scripts/wiki/libraries)
 - [dtutils](https://github.com/darktable-org/lua-scripts/wiki/dtutils)
